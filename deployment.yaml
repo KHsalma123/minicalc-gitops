@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: minicalc
+  labels:
+    app: minicalc
+
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: minicalc
+  template:
+    metadata:
+      labels:
+        app: minicalc
+    spec:
+      imagePullSecrets:
+        - name: ghcr-secret
+      containers:
+        - name: minicalc
+          image: ghcr.io/khsalma123/minicalc:latest
+          imagePullPolicy: Always
+          stdin: true
+          tty: true
