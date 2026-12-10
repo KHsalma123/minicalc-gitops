@@ -219,10 +219,6 @@ Le dépôt GitOps contient la configuration Kubernetes utilisée par Argo CD pou
 
 ---
 
-9. Réalisation
-
-Projet réalisé en binôme dans le cadre d'une démonstration de pipeline CI/CD DevSecOps, mettant en pratique l'approche GitOps et le déploiement continu avec Kubernetes et Argo CD.
-
 ## 9. Réalisation
 
 Projet réalisé en binôme dans le cadre d'une démonstration de pipeline CI/CD DevSecOps, mettant en pratique l'approche GitOps et le déploiement continu avec Kubernetes et Argo CD.
