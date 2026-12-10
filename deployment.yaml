@@ -20,7 +20,7 @@ spec:
         - name: ghcr-secret
       containers:
         - name: minicalc
-          image: ghcr.io/khsalma123/minicalc:c82d9d894e50fedd0abf340a3cba3c2979dcb199
+          image: ghcr.io/khsalma123/minicalc:b8863959de586b07f2ba4bc8b767c1a5d631f9dd
           imagePullPolicy: Always
           stdin: true
           tty: true
